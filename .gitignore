@@ -1,0 +1,17 @@
+# Data (fetch via README command)
+data/
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# OS / editor
+.DS_Store
+.vscode/
